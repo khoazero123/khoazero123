@@ -13,13 +13,13 @@ Cửa Lò, Nghệ An, Việt Nam · +84 963 212 280 · [khoazero123@gmail.com](m
 
 ### CV by role
 
-| Role | Vietnamese | English |
-| --- | --- | --- |
-| **Software Engineering**<br>Python · Node.js · AI Automation · CI/CD | [PDF](cv/software-engineering/CV_VoVanKhoa_Software_Engineering_VI.pdf) | [PDF](cv/software-engineering/CV_VoVanKhoa_Software_Engineering_EN.pdf) |
-| **Python & AI**<br>Python · LLM · RAG · AI Agents | [PDF](cv/python-ai/CV_VoVanKhoa_Python_AI_VI.pdf) | [PDF](cv/python-ai/CV_VoVanKhoa_Python_AI_EN.pdf) |
-| **Node.js**<br>NestJS · TypeScript · API & Real-time | [PDF](cv/nodejs/CV_VoVanKhoa_NodeJS_VI.pdf) | [PDF](cv/nodejs/CV_VoVanKhoa_NodeJS_EN.pdf) |
-| **Senior PHP Developer**<br>Laravel · E-commerce · API | [PDF](cv/senior-php/CV_VoVanKhoa_Senior_PHP_VI.pdf) | [PDF](cv/senior-php/CV_VoVanKhoa_Senior_PHP_EN.pdf) |
-| **IT Support**<br>Infrastructure · Networking · Servers | [PDF](cv/it-support/CV_VoVanKhoa_IT_Support_VI.pdf) | [PDF](cv/it-support/CV_VoVanKhoa_IT_Support_EN.pdf) |
+| Role | Vietnamese PDF | Vietnamese Markdown | English PDF | English Markdown |
+| --- | --- | --- | --- | --- |
+| **Software Engineering**<br>Python · Node.js · AI Automation · CI/CD | [PDF](cv/software-engineering/CV_VoVanKhoa_Software_Engineering_VI.pdf) | [Markdown](cv/software-engineering/CV_VoVanKhoa_Software_Engineering_VI.md) | [PDF](cv/software-engineering/CV_VoVanKhoa_Software_Engineering_EN.pdf) | [Markdown](cv/software-engineering/CV_VoVanKhoa_Software_Engineering_EN.md) |
+| **Python & AI**<br>Python · LLM · RAG · AI Agents | [PDF](cv/python-ai/CV_VoVanKhoa_Python_AI_VI.pdf) | [Markdown](cv/python-ai/CV_VoVanKhoa_Python_AI_VI.md) | [PDF](cv/python-ai/CV_VoVanKhoa_Python_AI_EN.pdf) | [Markdown](cv/python-ai/CV_VoVanKhoa_Python_AI_EN.md) |
+| **Node.js**<br>NestJS · TypeScript · API & Real-time | [PDF](cv/nodejs/CV_VoVanKhoa_NodeJS_VI.pdf) | [Markdown](cv/nodejs/CV_VoVanKhoa_NodeJS_VI.md) | [PDF](cv/nodejs/CV_VoVanKhoa_NodeJS_EN.pdf) | [Markdown](cv/nodejs/CV_VoVanKhoa_NodeJS_EN.md) |
+| **Senior PHP Developer**<br>Laravel · E-commerce · API | [PDF](cv/senior-php/CV_VoVanKhoa_Senior_PHP_VI.pdf) | [Markdown](cv/senior-php/CV_VoVanKhoa_Senior_PHP_VI.md) | [PDF](cv/senior-php/CV_VoVanKhoa_Senior_PHP_EN.pdf) | [Markdown](cv/senior-php/CV_VoVanKhoa_Senior_PHP_EN.md) |
+| **IT Support**<br>Infrastructure · Networking · Servers | [PDF](cv/it-support/CV_VoVanKhoa_IT_Support_VI.pdf) | [Markdown](cv/it-support/CV_VoVanKhoa_IT_Support_VI.md) | [PDF](cv/it-support/CV_VoVanKhoa_IT_Support_EN.pdf) | [Markdown](cv/it-support/CV_VoVanKhoa_IT_Support_EN.md) |
 
 ### About
 
